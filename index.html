@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Warehouse Buddy</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Warehouse Buddy</h1>
+    <input type="text" id="question" placeholder="Ask about inventory..." />
+    <button onclick="askQuestion()">Ask</button>
+    <button id="getRidBtn">🗑️ Get Rid of Material</button>
+    <div id="answer"></div>
+  </div>
+
+  <script>
+    async function askQuestion(text = null) {
+      const question = text || document.getElementById("question").value;
+
+      const response = await fetch("/ask", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ question: question }),
+      });
+
+      const data = await response.json();
+      document.getElementById("answer").innerText = data.answer;
+    }
+
+    document.getElementById("getRidBtn").onclick = async () => {
+      const response = await fetch("/getrid", {
+        method: "POST"
+      });
+      const data = await response.json();
+      document.getElementById("answer").innerHTML = marked.parse(data.result);
+    };
+  </script>
+</body>
+</html>

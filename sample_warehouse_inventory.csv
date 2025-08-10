@@ -1,0 +1,51 @@
+Item ID,Item Name,Category,Quantity in Stock,Unit Price ($),Reorder Level,Supplier,Last Restocked
+A1001,Printer,Electronics,179,695.25,44,FurniCo,7/29/2025
+A1002,Notebook,Stationery,225,67.87,10,FurniCo,6/29/2025
+A1003,Pen,Accessories,164,542.04,12,TechSupply Co.,7/30/2025
+A1004,Printer,Electronics,266,500.89,27,DisplayPros,6/7/2025
+A1005,Mouse,Accessories,38,707.88,11,GadgetHub,7/30/2025
+A1006,Monitor,Electronics,290,647.19,46,TechSupply Co.,6/12/2025
+A1007,Keyboard,Accessories,115,384.68,20,KeyBoardWorld,7/15/2025
+A1008,Mouse,Accessories,259,370.26,22,KeyBoardWorld,7/28/2025
+A1009,Pen,Accessories,206,449.16,14,GadgetHub,7/8/2025
+A1010,Mouse,Accessories,255,396.2,8,MouseMakers Inc.,7/4/2025
+A1011,Chair,Furniture,209,542.05,31,TechSupply Co.,7/18/2025
+A1012,Pen,Accessories,284,63.74,18,KeyBoardWorld,6/15/2025
+A1013,Mouse,Accessories,283,552.92,29,KeyBoardWorld,6/19/2025
+A1014,Chair,Furniture,58,193.48,15,FurniCo,7/28/2025
+A1015,Monitor,Electronics,276,458.76,42,KeyBoardWorld,7/12/2025
+A1016,Mouse,Accessories,203,636.3,9,PaperMart,7/8/2025
+A1017,Printer,Electronics,140,489.91,40,FurniCo,7/25/2025
+A1018,Chair,Furniture,225,231.28,21,PrintZone,6/18/2025
+A1019,Keyboard,Accessories,266,712.08,44,TechSupply Co.,6/23/2025
+A1020,Notebook,Stationery,168,364.45,40,PaperMart,7/21/2025
+A1021,Chair,Furniture,100,241.74,34,PrintZone,6/16/2025
+A1022,Pen,Accessories,275,119.63,14,DisplayPros,6/19/2025
+A1023,Mouse,Accessories,246,845.81,49,TechSupply Co.,6/29/2025
+A1024,Chair,Furniture,114,737.46,21,KeyBoardWorld,6/11/2025
+A1025,Chair,Furniture,11,858.72,24,TechSupply Co.,8/5/2025
+A1026,Desk,Furniture,30,724.89,37,FurniCo,6/10/2025
+A1027,Scanner,Electronics,35,718.81,45,FurniCo,7/3/2025
+A1028,Laptop,Electronics,111,530.52,19,PrintZone,6/28/2025
+A1029,Pen,Accessories,136,271.2,39,PrintZone,6/13/2025
+A1030,Laptop,Electronics,219,33.16,32,PrintZone,6/8/2025
+A1031,Monitor,Electronics,12,813.71,12,GadgetHub,7/24/2025
+A1032,Printer,Electronics,279,54.95,8,PrintZone,6/22/2025
+A1033,Keyboard,Accessories,204,936.31,29,GadgetHub,7/22/2025
+A1034,Laptop,Electronics,189,60.28,45,PrintZone,6/8/2025
+A1035,Printer,Electronics,60,343.05,29,PrintZone,7/7/2025
+A1036,Scanner,Electronics,136,892.25,13,MouseMakers Inc.,7/14/2025
+A1037,Mouse,Accessories,17,518.32,45,FurniCo,7/16/2025
+A1038,Chair,Furniture,171,120.57,17,FurniCo,7/22/2025
+A1039,Monitor,Electronics,195,346.93,10,PaperMart,6/28/2025
+A1040,Desk,Furniture,150,846.74,19,KeyBoardWorld,6/27/2025
+A1041,Monitor,Electronics,129,121.45,46,KeyBoardWorld,7/26/2025
+A1042,Desk,Furniture,49,451.76,7,PaperMart,7/23/2025
+A1043,Monitor,Electronics,259,897.62,49,FurniCo,8/1/2025
+A1044,Monitor,Electronics,98,811.16,34,DisplayPros,7/12/2025
+A1045,Printer,Electronics,58,535,25,KeyBoardWorld,6/11/2025
+A1046,Pen,Accessories,182,77.56,50,PaperMart,6/30/2025
+A1047,Desk,Furniture,209,611.73,17,TechSupply Co.,6/17/2025
+A1048,Desk,Furniture,32,271.31,10,PaperMart,7/21/2025
+A1049,Notebook,Stationery,44,940.59,37,PaperMart,7/16/2025
+A1050,Scanner,Electronics,260,21.88,43,TechSupply Co.,6/30/2025
